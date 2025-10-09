@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|c:\\users\\maiko\\source\\repos\\thaihoangsang_ktrafe\\views\\home\\amazon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|solutionrelative:views\\home\\amazon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|c:\\users\\maiko\\source\\repos\\thaihoangsang_ktrafe\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|c:\\users\\maiko\\source\\repos\\thaihoangsang_ktrafe\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|solutionrelative:content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|c:\\users\\maiko\\source\\repos\\thaihoangsang_ktrafe\\content\\amazonstyle.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|solutionrelative:content\\amazonstyle.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|c:\\users\\maiko\\source\\repos\\thaihoangsang_ktrafe\\content\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|solutionrelative:content\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|c:\\users\\maiko\\source\\repos\\thaihoangsang_ktrafe\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{44BAD996-13E9-4C33-84D6-99689BDD30EB}|ThaiHoangSang_KtraFE.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "amazonstyle.css",
+              "DocumentMoniker": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Content\\amazonstyle.css",
+              "RelativeDocumentMoniker": "Content\\amazonstyle.css",
+              "ToolTip": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Content\\amazonstyle.css",
+              "RelativeToolTip": "Content\\amazonstyle.css",
+              "ViewState": "AgIAAIkBAAAAAAAAAAAAwLEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-09T13:00:10.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site.css",
+              "DocumentMoniker": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Content\\Site.css",
+              "RelativeDocumentMoniker": "Content\\Site.css",
+              "ToolTip": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Content\\Site.css",
+              "RelativeToolTip": "Content\\Site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-09T12:59:50.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "bootstrap-grid.css",
+              "DocumentMoniker": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Content\\bootstrap-grid.css",
+              "RelativeDocumentMoniker": "Content\\bootstrap-grid.css",
+              "ToolTip": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Content\\bootstrap-grid.css",
+              "RelativeToolTip": "Content\\bootstrap-grid.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-09T12:59:46.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Amazon.cshtml",
+              "DocumentMoniker": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Views\\Home\\Amazon.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Amazon.cshtml",
+              "ToolTip": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Views\\Home\\Amazon.cshtml*",
+              "RelativeToolTip": "Views\\Home\\Amazon.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T12:54:23.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T12:54:14.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\maiko\\source\\repos\\ThaiHoangSang_KtraFE\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:53:05.272Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
